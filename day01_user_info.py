@@ -1,0 +1,8 @@
+name = (input("what is your name ?" ))
+age = int(input("age:"))
+city = (input("your from:"))
+next_year = (age + 1)
+print(name)
+print(age)
+print(city)
+print(next_year)
